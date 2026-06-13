@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Mi portafolio de aprendizaje web</title>
+
+    <link rel="icon" href="/img/mundito.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="/css/general.css">
+    <link rel="stylesheet" href="/css/portafolio.css">
+</head>
+
+<body>
+
+    <header>
+        <h1> Mi portafolio de aprendizaje web</h1>
+        <p>Proyectos, habilidades y avances en HTML y CSS</p>
+    </header>
+
+    <nav>
+        <a href="../index.html">
+            <i class="fa-solid fa-house"></i> Inicio
+        </a>
+        <a href="../pages/buscar.html">Buscar</a>
+        <a href="../pages/cto/contacto.html">Contacto</a>
+        <a href="../pages/portafolio.html" class="activo">
+            <i class="fa-solid fa-briefcase"></i> Portafolio
+        </a>
+    </nav>
+
+    <main>
+        <!-- Sección introductoria -->
+        <section id="intro-portafolio">
+            <h2>Bienvenido a mi portafolio</h2>
+            <p>
+                En esta sección comparto mi progreso en el desarrollo web, los proyectos prácticos que he realizado
+                y las habilidades que estoy fortaleciendo. Cada bloque representa un área de aprendizaje.
+            </p>
+            <p class="nota">
+                <i class="fa-solid fa-code"></i> Este portafolio se construye con HTML semántico y CSS responsivo.
+            </p>
+        </section>
+
+        <!-- Tres artículos / tarjetas de información -->
+        <section id="proyectos">
+            <h2>Proyectos destacados</h2> 
+            <div class="tarjetas-container">
+                <article class="tarjeta-portafolio">
+                    <i class="fa-solid fa-file-code fa-2x"></i>
+                    <h3>Sitio personal semántico</h3>
+                    <p>
+                        Maquetación completa usando etiquetas como <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>,
+                        <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code> y
+                        <code>&lt;footer&gt;</code>.
+                    </p>
+                    <figure>
+                        <img src="/img/espe/semantica.png" alt="Estructura semántica HTML">
+                        <figcaption>Uso correcto de la semántica HTML5</figcaption>
+                    </figure>
+                </article>
+
+                <article class="tarjeta-portafolio">
+                    <i class="fa-solid fa-mobile-alt fa-2x"></i>
+                    <h3>Diseño responsivo</h3>
+                    <p>
+                        Aplicación de media queries, flexbox y unidades relativas para que el sitio se vea bien
+                        en móviles, tablets y escritorio.
+                    </p>
+                    <figure>
+                        <img src="/img/espe/responsive.jpg" alt="Vista responsive">
+                        <figcaption>Adaptación a diferentes pantallas</figcaption>
+                    </figure>
+                </article>
+
+                <article class="tarjeta-portafolio">
+                    <i class="fa-solid fa-palette fa-2x"></i>
+                    <h3>Estilos avanzados con CSS</h3>
+                    <p>
+                        Uso de clases, IDs, pseudo-clases (:hover), bordes redondeados, sombras y gradientes
+                        para mejorar la experiencia visual.
+                    </p>
+                    <figure>
+                        <img src="/img/espe/css.png" alt="Ejemplo de estilos CSS">
+                        <figcaption>Personalización completa de la interfaz</figcaption>
+                    </figure>
+                </article>
+            </div>
+        </section>
+
+        <!-- Tabla de avance de aprendizaje -->
+        <section id="tabla-avance">
+            <h2>Tabla de progreso en tecnologías web</h2>
+            <table>
+                <caption>Nivel de dominio actual (1-10)</caption>
+                <thead>
+                    <tr>
+                        <th>Tecnología</th>
+                        <th>Nivel actual</th>
+                        <th>Progreso (%)</th>
+                        <th>Meta</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>HTML5 (semántica, formularios, multimedia)</td>
+                        <td>8</td>
+                        <td><progress value="80" max="100"></progress> 80%</td>
+                        <td>Dominio completo</td>
+                    </tr>
+                    <tr>
+                        <td>CSS3 (selectores, box model, flexbox)</td>
+                        <td>7</td>
+                        <td><progress value="70" max="100"></progress> 70%</td>
+                        <td>Maquetar cualquier diseño</td>
+                    </tr>
+                    <tr>
+                        <td>CSS Grid</td>
+                        <td>5</td>
+                        <td><progress value="50" max="100"></progress> 50%</td>
+                        <td>Layouts complejos</td>
+                    </tr>
+                    <tr>
+                        <td>Diseño responsivo (media queries)</td>
+                        <td>8</td>
+                        <td><progress value="80" max="100"></progress> 80%</td>
+                        <td>Webs adaptables a todo</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Bloque adicional: Habilidades en forma de lista (opcional pero enriquecedor) -->
+        <section id="habilidades">
+            <h2>Habilidades técnicas adquiridas</h2>
+            <ul class="lista-habilidades">
+                <li><i class="fa-solid fa-check-circle"></i> Estructura HTML con etiquetas semánticas</li>
+                <li><i class="fa-solid fa-check-circle"></i> Enlace de múltiples páginas y rutas relativas</li>
+                <li><i class="fa-solid fa-check-circle"></i> Uso de Flexbox para menús y tarjetas</li>
+                <li><i class="fa-solid fa-check-circle"></i> Implementación de media queries para móviles</li>
+                <li><i class="fa-solid fa-check-circle"></i> Formularios con validación nativa</li>
+                <li><i class="fa-solid fa-check-circle"></i> Integración de íconos y fuentes externas</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy;Portafolio de aprendizaje web</p>
+        <p>Todos los proyectos reflejan práctica constante de HTML y CSS.</p>
+        <address>
+            <i class="fa-solid fa-envelope"></i> contacto@ejemplo.com<br>
+        </address>
+    </footer>
+
+</body>
+
+</html>

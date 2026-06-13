@@ -1,0 +1,128 @@
+/* ============================================================
+   portafolio.css
+   Estilos específicos para la página portafolio.html
+   ============================================================ */
+
+/* Ajuste del color del encabezado para diferenciar */
+header {
+    background-color: #2c3e50;
+    color: white;
+}
+
+/* Sección introductoria con ID */
+#intro-portafolio {
+    background-color: #ecf0f1;
+    border-left: 8px solid #dba112;
+}
+
+#intro-portafolio h2 {
+    color: #2c3e50;
+}
+
+
+
+/* Contenedor de tarjetas usando Flexbox */
+.tarjetas-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.tarjeta-portafolio {
+    flex: 1 1 280px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.tarjeta-portafolio h3{
+color: #2b3030;
+}
+
+.tarjeta-portafolio:hover {
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    border: 1px solid #1b7505;
+}
+
+.tarjeta-portafolio i {
+    color: #dba112;
+    margin-bottom: 12px;
+}
+
+.tarjeta-portafolio figure {
+    margin: 15px 0 0;
+}
+
+.tarjeta-portafolio img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+}
+
+/* Tabla de avance con estilo mejorado */
+#tabla-avance table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fefefe;
+}
+
+#tabla-avance th {
+    background-color: #2c3e50;
+    color: white;
+}
+
+#tabla-avance td {
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+
+#tabla-avance tr:hover {
+    background-color: #f9f2e0;
+}
+
+/* Lista de habilidades */
+.lista-habilidades {
+    list-style: none;
+    padding-left: 0;
+    display: grid;
+    gap: 12px;
+}
+
+.lista-habilidades li {
+    background-color: #f4f6f8;
+    padding: 10px 15px;
+    border-radius: 30px;
+    font-weight: bold;
+    color: #0d1910;
+}
+
+.lista-habilidades i {
+    color: #1b7505;
+    margin-right: 10px;
+}
+
+/* Clase activa para el menú (similar a buscar.css) */
+nav a.activo {
+    background-color: #85af8f;
+    color: white;
+    border-bottom: 3px solid #dba112;
+}
+
+/* Media query para mantener coherencia responsiva (heredada de general.css) */
+@media (max-width: 700px) {
+    .tarjetas-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .tarjeta-portafolio {
+        width: 100%;
+    }
+    .lista-habilidades {
+        grid-template-columns: 1fr;
+    }
+    
+}
